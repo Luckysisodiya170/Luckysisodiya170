@@ -8,8 +8,8 @@ I am a passionate Full Stack Developer with a strong foundation in modern web de
 
 ## 🧑‍💻 About Me
 
-- 🎓 Pursuing **B.Tech (2023–2026)** from **Malwa Institute of Technology (RGPV)**
-- 💼 Internship Experience: **Indvibe Infotech Pvt Ltd, Indore (3 Months)**
+- 🎓 Education **B.Tech (2023–2026)** from **Malwa Institute of Technology (RGPV)**
+- 💼 Internship Experience: **black cube solution llc (4 Months)**
 - 🔧 Skilled in building **frontend and backend web applications**
 - 🌱 Currently focusing on **full-stack architecture, APIs, and database optimization**
 - 📍 Based in **Indore, Madhya Pradesh, India**
@@ -73,7 +73,7 @@ I am a passionate Full Stack Developer with a strong foundation in modern web de
 
 ## 💼 Work Experience
 
-### **Indvibe Infotech Pvt Ltd – Indore**
+### **black cube solution llc – Indore**
 **Full Stack Developer Intern**  
 _Apr 2025 – Jul 2025_
 
